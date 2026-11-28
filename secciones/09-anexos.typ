@@ -3,7 +3,7 @@
 
 El repositorio contiene el código del controlador, los modelos Event-B y NuSMV, la escena de CoppeliaSim y los registros de validación. Enlace:
 
-#link("https://github.com/rikich3/afev_proyecto_final_articulo")[#underline[#text(size: 8pt, fill: rgb("#0055a4"))[https://github.com/rikich3/afev_proyecto_final_articulo]]]
+#link("https://github.com/SaulSivincha/afev-enclavamiento-faja-minera")[#underline[#text(size: 8pt, fill: rgb("#0055a4"))[https://github.com/SaulSivincha/afev-enclavamiento-faja-minera]]]
 
 #heading(level: 1, numbering: none)[Apéndice B]
 #align(center)[Video de demostración]

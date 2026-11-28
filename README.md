@@ -2,7 +2,7 @@
 
 Especificación formal, verificación y validación simulada de un enclavamiento de seguridad para el mantenimiento de una faja minera, con alcance de una faja, una zona y dos operarios. El proyecto integra tres niveles de evidencia: refinamiento en Event-B (`M0–M2`, 272 obligaciones demostradas), *model checking* en NuSMV (5 propiedades sobre 119 estados alcanzables) y evaluación de un controlador Python sobre CoppeliaSim mediante ZeroMQ y un monitor físico independiente (134 de 135 corridas conformes; SC-09-c no evaluable por reloj congelado).
 
-**Enlaces de entrega:** [repositorio con el código](https://github.com/rikich3/afev_proyecto_final_articulo) · [carpeta pública para el video](https://drive.google.com/drive/folders/13ZNCSCxpw_CGTOw7t7MFVxj0Lq4FqwKS). El video todavía no se ha subido a la carpeta.
+**Enlaces de entrega:** [repositorio con el código](https://github.com/rikich3/afev_proyecto_final_articulo) · [video de demostración en Google Drive](https://drive.google.com/drive/folders/13ZNCSCxpw_CGTOw7t7MFVxj0Lq4FqwKS).
 
 ## Guía rápida para el revisor
 

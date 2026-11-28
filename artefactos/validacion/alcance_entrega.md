@@ -9,7 +9,7 @@
   y hashes reproducibles. Esta evidencia técnica no se adjunta al artículo.
 - Demostración de la planta. El artículo incorpora una captura y una tabla
   breve. El repositorio conserva escena, código, datos y reproducción.
-- La presentación y el video quedan fuera del alcance acordado.
+- La presentación queda fuera de esta entrega. La [carpeta pública del video](https://drive.google.com/drive/folders/13ZNCSCxpw_CGTOw7t7MFVxj0Lq4FqwKS) ya está creada; la grabación se añadirá cuando esté disponible.
 
 La [matriz](trazabilidad.csv) enlaza requisitos, fenómenos simulados,
 elementos de Event-B y propiedades aplicables de NuSMV. La

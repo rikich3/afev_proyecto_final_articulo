@@ -24,5 +24,6 @@
   #include "secciones/06-validacion.typ"
   #include "secciones/07-resultados.typ"
   #include "secciones/08-conclusiones.typ"
+  #include "secciones/09-anexos.typ"
   #include "secciones/09-referencias.typ"
 ]

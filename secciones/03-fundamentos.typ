@@ -14,4 +14,4 @@ Rodin genera obligaciones para comprobar que la inicialización establece los in
 
 == Estado abstracto y observación física
 
-El modelo abstracto representa ocupación y potencia mediante conjuntos. En los ensayos, el controlador leyó las señales de los sensores y emitió órdenes. Un monitor independiente consultó la ocupación geométrica y el estado físico del contacto. Esta arquitectura permite contrastar la decisión lógica con la respuesta de la planta. La apertura del contacto y la parada mecánica se midieron como sucesos diferentes, pues el movimiento residual condiciona el ingreso de mantenimiento.
+El modelo abstracto representa ocupación y potencia mediante conjuntos. En los ensayos, el controlador leyó las señales de los sensores y emitió órdenes. Un monitor independiente consultó la ocupación geométrica y el estado físico del contacto. Esta arquitectura permite contrastar la decisión lógica con la respuesta de la planta. La energía residual debe controlarse antes de intervenir la máquina @osha. Por ello, la apertura del contacto y la parada mecánica se midieron como sucesos diferentes en los ensayos.

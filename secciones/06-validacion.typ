@@ -40,7 +40,7 @@ El modelo presupone acceso controlado y funcionamiento nominal de puerta y secci
 
 == Escenarios y preparación
 
-El protocolo organiza requisitos, criterios y evidencia siguiendo el contexto metodológico de ISO/IEC/IEEE 29148 e ISO/IEC/IEEE 29119-2 @iso29148 @iso29119. Incluye trece escenarios de operación nominal, mantenimiento, bloqueos, órdenes incompatibles, retardos, sensores inválidos, contacto pegado, desconexión, identidades incorrectas, reinicio, intrusión y emergencia durante rearme. Los casos relacionan los estímulos con RF-01–RF-10.
+La organización y trazabilidad de los requisitos toman como referencia ISO/IEC/IEEE 29148 @iso29148. La planificación de casos, criterios y evidencia de prueba toma como referencia los procesos de ISO/IEC/IEEE 29119-2 @iso29119. El protocolo incluye trece escenarios de operación nominal, mantenimiento, bloqueos, órdenes incompatibles, retardos, sensores inválidos, contacto pegado, desconexión, identidades incorrectas, reinicio, intrusión y emergencia durante rearme. Los casos relacionan los estímulos con RF-01–RF-10.
 
 Se ejecutaron tres pilotos en CoppeliaSim EDU 4.10 para arranque, mantenimiento y pérdida de comunicación. La campaña combinó 41 corridas deterministas, 90 con semillas reproducibles y cuatro de sensibilidad al paso de 10 o 20 ms. Cada corrida comenzó con la escena restablecida y verificó las precondiciones mediante un prefijo de operaciones nominales. Se conservaron versiones, parámetros, semilla y hash de cada traza.
 

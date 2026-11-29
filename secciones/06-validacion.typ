@@ -44,7 +44,7 @@ La organización y trazabilidad de los requisitos toman como referencia ISO/IEC/
 
 Se ejecutaron tres pilotos en CoppeliaSim EDU 4.10 para arranque, mantenimiento y pérdida de comunicación. La campaña combinó 41 corridas deterministas, 90 con semillas reproducibles y cuatro de sensibilidad al paso de 10 o 20 ms. Cada corrida comenzó con la escena restablecida y verificó las precondiciones mediante un prefijo de operaciones nominales. Se conservaron versiones, parámetros, semilla y hash de cada traza.
 
-Schamp y colaboradores muestran el uso de un modelo digital para probar software de control en la puesta en marcha virtual @schamp2022. El montaje de este estudio conectó el controlador con una planta simulada. El monitor independiente evaluó la ocupación por geometría y la potencia mediante el contacto y el seccionador simulados. El supervisor leyó el sensor volumétrico y los eventos RFID por ZeroMQ. Para simular la desconexión se cerró el socket del supervisor y un segundo cliente leyó el historial que la escena registró con su propio reloj.
+El montaje conectó el controlador con una planta simulada. El monitor independiente evaluó la ocupación por geometría y la potencia mediante el contacto y el seccionador simulados. El supervisor leyó el sensor volumétrico y los eventos RFID por ZeroMQ. Para simular la desconexión se cerró el socket del supervisor y un segundo cliente leyó el historial que la escena registró con su propio reloj.
 
 == Indicadores y criterios
 
